@@ -1,0 +1,8 @@
+[package]
+name = "advent_of_code_2026"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "day_1"
+path = "day_1/main.rs"
