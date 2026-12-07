@@ -2,7 +2,16 @@
 name = "advent_of_code_2026"
 version = "0.1.0"
 edition = "2021"
+default-run = "day_1"
 
 [[bin]]
 name = "day_1"
 path = "day_1/main.rs"
+
+[[bin]]
+name = "day_2"
+path = "day_2/main.rs"
+
+[[bin]]
+name = "day_2_part_2"
+path = "day_2/main_2.rs"
