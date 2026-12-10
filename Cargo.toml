@@ -35,3 +35,11 @@ path = "day_5/main.rs"
 [[bin]]
 name = "day_5_part_2"
 path = "day_5/main_2.rs"
+
+[[bin]]
+name = "day_7"
+path = "day_7/main.rs"
+
+[[bin]]
+name = "day_7_part_2"
+path = "day_7/main_2.rs"
